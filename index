@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NM: Viaje a Creta</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f3f0;
+        }
+        .text-brown {
+            color: #8c5b3e;
+        }
+        .bg-brown-light {
+            background-color: #e9e2d7;
+        }
+        .collapsible-header {
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .collapsible-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+        .collapsible-content.expanded {
+            max-height: 1000px; /* A large enough value to allow the content to show */
+            transition: max-height 0.5s ease-in;
+        }
+        .collapsible-header .arrow {
+            transition: transform 0.3s ease-in-out;
+        }
+        .collapsible-header.expanded .arrow {
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+    <div class="max-w-6xl mx-auto">
+        <header class="text-center mb-10">
+            <h1 class="text-4xl md:text-5xl font-bold text-brown">NM: Viaje a Creta</h1>
+            <p class="mt-2 text-lg text-gray-600">Una guía visual y cultural (15–29 Agosto)</p>
+        </header>
+
+        <main id="itinerary-app">
+            <!-- Etapa 1 -->
+            <section class="mb-12">
+                <h2 class="text-3xl font-bold text-brown mb-4 border-b-2 border-brown pb-2">Etapa 1: Vathi – Agios Nikolaos</h2>
+                <div class="space-y-6">
+                    <!-- Day 15/08 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg">
+                        <div class="collapsible-header p-2 bg-brown-light rounded-lg">
+                            <h3 class="text-xl font-semibold text-gray-800">🗓️ Viernes 15/08: Heraklion cultural</h3>
+                            <span class="arrow text-lg">▼</span>
+                        </div>
+                        <div class="collapsible-content space-y-4 pt-4">
+                            <!-- Museo Arqueológico -->
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <details class="mb-2">
+                                    <summary class="font-bold text-brown text-lg cursor-pointer">🖼️ Museo Arqueológico de Heraklion</summary>
+                                    <p class="mt-2 text-gray-700">El Museo Arqueológico de Heraklion alberga la mayor colección de artefactos de la civilización minoica, la primera cultura avanzada de Europa. Sus piezas, como el famoso disco de Festo, revelan una sociedad sofisticada, con una escritura aún no descifrada y un arte único. Es un viaje en el tiempo a la Creta de hace 4.000 años, permitiendo comprender la grandeza de una cultura que, en muchos aspectos, estaba muy por delante de su tiempo.</p>
+                                    <div class="mt-4">
+                                        <h4 class="font-bold text-brown">Ideas de Contenido:</h4>
+                                        <ul class="list-disc list-inside text-gray-700">
+                                            <li>**Reel:** Montaje de tomas de los artefactos más icónicos, como el disco de Festo o el Anillo del Rey. Texto en pantalla: "Whispers from the Past."</li>
+                                            <li>**Stories:** Comparte una foto de un jarrón minoico y pregunta a los seguidores qué creen que representa.</li>
+                                        </ul>
+                                    </div>
+                                </details>
+                            </div>
+                            <!-- Palacio de Cnosos -->
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <details class="mb-2">
+                                    <summary class="font-bold text-brown text-lg cursor-pointer">🏺 Palacio de Cnosos</summary>
+                                    <p class="mt-2 text-gray-700">El epicentro de la civilización minoica, el Palacio de Cnosos es un lugar de mito y leyenda. Se cree que fue la residencia del mítico Rey Minos y el famoso laberinto del Minotauro. Sus ruinas, con sus impresionantes frescos y su intrincada arquitectura, evocan la grandeza de una civilización que floreció en la Edad del Bronce. La visita, ideal por la tarde para evitar el calor, es una oportunidad de caminar por las mismas estancias donde la historia y la mitología se entrelazan.</p>
+                                    <div class="mt-4">
+                                        <h4 class="font-bold text-brown">Ideas de Contenido:</h4>
+                                        <ul class="list-disc list-inside text-gray-700">
+                                            <li>**Reel:** Un montaje de tomas del palacio al atardecer con texto "Stepping into the cradle of civilization".</li>
+                                            <li>**Stories:** Lanza un "quiz" sobre los mitos de Minos y el Minotauro.</li>
+                                        </ul>
+                                    </div>
+                                </details>
+                            </div>
+                            <!-- Fortaleza veneciana de Koules -->
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <details class="mb-2">
+                                    <summary class="font-bold text-brown text-lg cursor-pointer">🏰 Fortaleza de Koules</summary>
+                                    <p class="mt-2 text-gray-700">Construida por los venecianos en el siglo XVI, esta impresionante fortaleza dominaba la entrada del puerto de Heraklion. Conocida como "Candia" durante la ocupación veneciana, sus imponentes muros resistieron el asedio otomano durante 21 años, el más largo de la historia. Hoy, la fortaleza es un testimonio de su pasado militar y un lugar perfecto para disfrutar de un paseo al atardecer, observando el mar que una vez protegió.</p>
+                                    <div class="mt-4">
+                                        <h4 class="font-bold text-brown">Ideas de Contenido:</h4>
+                                        <ul class="list-disc list-inside text-gray-700">
+                                            <li>**Post:** Una foto de la fortaleza con el atardecer de fondo, con una caption que hable de su historia militar.</li>
+                                        </ul>
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Day 16/08 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg">
+                        <div class="collapsible-header p-2 bg-brown-light rounded-lg">
+                            <h3 class="text-xl font-semibold text-gray-800">🗓️ Sábado 16/08: Elounda y Spinalonga</h3>
+                            <span class="arrow text-lg">▼</span>
+                        </div>
+                        <div class="collapsible-content space-y-4 pt-4">
+                            <!-- Spinalonga -->
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <details class="mb-2">
+                                    <summary class="font-bold text-brown text-lg cursor-pointer">🚤 Isla-fortaleza de Spinalonga</summary>
+                                    <p class="mt-2 text-gray-700">Spinalonga es un lugar de belleza inquietante y una historia densa. Originalmente una fortaleza veneciana, es más conocida por su conmovedor pasado como una de las últimas **colonias de leprosos** de Europa. Sus muros, que una vez protegieron a los cretenses de los otomanos, luego se convirtieron en un refugio para los olvidados. Durante más de 50 años, a pesar del aislamiento, floreció una comunidad organizada. Las ruinas de sus casas y su iglesia son un testimonio silencioso de la resiliencia humana. La etimología de su nombre, de "spina" y "longa", la describe como una espina larga que sobresale del mar.</p>
+                                    <div class="mt-4">
+                                        <h4 class="font-bold text-brown">Ideas de Contenido:</h4>
+                                        <ul class="list-disc list-inside text-gray-700">
+                                            <li>**Reel:** Tomas en slow-motion de los muros de la fortaleza de Spinalonga con una canción melancólica.</li>
+                                            <li>**Stories:** Fotos del camino panorámico de Elounda con un "quiz" sobre la historia de la isla.</li>
+                                        </ul>
+                                    </div>
+                                </details>
+                            </div>
+                            <!-- Playa de Kolokytha -->
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <details class="mb-2">
+                                    <summary class="font-bold text-brown text-lg cursor-pointer">🏖️ Playa de Kolokytha</summary>
+                                    <p class="mt-2 text-gray-700">Kolokytha, que significa "calabaza" en griego, es una playa de aguas cristalinas y arena fina, un paraíso escondido lejos de las multitudes. Es un lugar perfecto para relajarse y disfrutar del mar. Su belleza natural y su tranquilidad ofrecen un contraste con la intensa historia de Spinalonga, recordándonos que Creta es una isla de extremos, de belleza y de pasado.</p>
+                                    <div class="mt-4">
+                                        <h4 class="font-bold text-brown">Ideas de Contenido:</h4>
+                                        <ul class="list-disc list-inside text-gray-700">
+                                            <li>**Post:** Una foto de las aguas turquesas y un texto sobre el contraste entre la historia y la paz natural.</li>
+                                            <li>**Stories:** Un "time-lapse" de las olas rompiendo en la orilla.</li>
+                                        </ul>
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Day 17/08 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg">
+                        <div class="collapsible-header p-2 bg-brown-light rounded-lg">
+                            <h3 class="text-xl font-semibold text-gray-800">🗓️ Domingo 17/08: Kritsa y Gournia</h3>
+                            <span class="arrow text-lg">▼</span>
+                        </div>
+                        <div class="collapsible-content space-y-4 pt-4">
+                            <!-- Kritsa -->
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <details class="mb-2">
+                                    <summary class="font-bold text-brown text-lg cursor-pointer">🏘️ Pueblo de Kritsa</summary>
+                                    <p class="mt-2 text-gray-700">Kritsa, uno de los pueblos más antiguos de Creta, se asienta sobre la antigua ciudad dórica de **Lato**. Famoso por su artesanía textil y sus calles estrechas, es un lugar para sentir el ritmo de la vida rural. Es un lugar donde la tradición se mantiene viva, un viaje en el tiempo a la autenticidad cretense. Sus casas encaladas y sus iglesias bizantinas son un testimonio del paso del tiempo y de la riqueza cultural de la zona.</p>
+                                    <div class="mt-4">
+                                        <h4 class="font-bold text-brown">Ideas de Contenido:</h4>
+                                        <ul class="list-disc list-inside text-gray-700">
+                                            <li>**Cinemagraph:** Un cinemagraph del agua en la bahía de Agios Nikolaos al amanecer, con un título limpio para transmitir quietud.</li>
+                                            <li>**Stories:** Fotos de la arquitectura tradicional de Kritsa, con un "quiz" sobre qué lugar es más fascinante.</li>
+                                        </ul>
+                                    </div>
+                                </details>
+                            </div>
+                            <!-- Yacimiento de Gournia -->
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <details class="mb-2">
+                                    <summary class="font-bold text-brown text-lg cursor-pointer">🏛️ Yacimiento minoico de Gournia</summary>
+                                    <p class="mt-2 text-gray-700">Conocido como la **"Pompeya minoica"**, este yacimiento revela un poblado del periodo minoico en un estado de conservación excepcional. A diferencia de los grandes palacios, Gournia muestra la vida cotidiana de la gente común hace más de 3.500 años. Sus calles empedradas, sus talleres y sus casas permiten visualizar la organización social y el urbanismo de la época. Es un lugar de inmersión en la historia, donde cada piedra cuenta la historia de una comunidad perdida.</p>
+                                    <div class="mt-4">
+                                        <h4 class="font-bold text-brown">Ideas de Contenido:</h4>
+                                        <ul class="list-disc list-inside text-gray-700">
+                                            <li>**Before/After:** Un carrusel que combine una foto del yacimiento de Gournia con una imagen antigua o ilustración para evocar su herencia.</li>
+                                        </ul>
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Day 18/08 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg">
+                        <div class="collapsible-header p-2 bg-brown-light rounded-lg">
+                            <h3 class="text-xl font-semibold text-gray-800">🗓️ Lunes 18/08: Mochlos, interior y relax</h3>
+                            <span class="arrow text-lg">▼</span>
+                        </div>
+                        <div class="collapsible-content space-y-4 pt-4">
+                            <!-- Mochlos y Kroustas -->
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <details class="mb-2">
+                                    <summary class="font-bold text-brown text-lg cursor-pointer">🧭 Mochlos y Kroustas</summary>
+                                    <p class="mt-2 text-gray-700">**Mochlos** es un pequeño y tranquilo pueblo de pescadores con una historia que se remonta a la época minoica. En una pequeña isla cercana se han encontrado importantes hallazgos arqueológicos. Es el lugar perfecto para experimentar la Creta auténtica, alejada de las multitudes, y capturar la vida pesquera tradicional. Por otro lado, **Kroustas** es un ejemplo perfecto de un pueblo interior, con su arquitectura de piedra y su atmósfera tranquila. Estos pueblos son el verdadero corazón de Creta, donde las tradiciones, el idioma y el estilo de vida se han mantenido intactos durante siglos.</p>
+                                    <div class="mt-4">
+                                        <h4 class="font-bold text-brown">Ideas de Contenido:</h4>
+                                        <ul class="list-disc list-inside text-gray-700">
+                                            <li>**Reel:** Montaje de clips de la vida lenta en Mochlos, con sonido de olas y música suave.</li>
+                                            <li>**Stories:** Vistas de los pueblos interiores, con un "Question Sticker" sobre qué lugar les gustaría descubrir.</li>
+                                            <li>**Post:** Una foto de la comida o del atardecer en Mochlos, con un texto sobre el valor de los pequeños placeres.</li>
+                                        </ul>
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Day 19/08 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg">
+                        <div class="collapsible-header p-2 bg-brown-light rounded-lg">
+                            <h3 class="text-xl font-semibold text-gray-800">🗓️ Martes 19/08: Meseta de Lassithi</h3>
+                            <span class="arrow text-lg">▼</span>
+                        </div>
+                        <div class="collapsible-content space-y-4 pt-4">
+                            <!-- Meseta de Lassithi y Cueva de Zeus -->
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <details class="mb-2">
+                                    <summary class="font-bold text-brown text-lg cursor-pointer">⛰️ Meseta de Lassithi y Cueva de Zeus</summary>
+                                    <p class="mt-2 text-gray-700">La Meseta de Lassithi es un vasto y fértil valle a gran altitud, conocido por sus miles de **molinos de viento** de vela blanca. Estos molinos, que datan del siglo XIX, eran un innovador sistema de irrigación que permitía a los agricultores aprovechar las aguas subterráneas para los cultivos. Sin embargo, su fama mitológica es aún mayor: la meseta es el hogar de la **Cueva de Zeus (Psichro)**. Según la leyenda, en esta cueva sagrada fue donde la titánide Rea escondió al pequeño Zeus para protegerlo de su padre, Cronos, que devoraba a sus hijos. La cueva fue un importante lugar de culto en la antigüedad y es un fascinante lugar donde la historia, la mitología y la vida rural se entrelazan.</p>
+                                    <div class="mt-4">
+                                        <h4 class="font-bold text-brown">Ideas de Contenido:</h4>
+                                        <ul class="list-disc list-inside text-gray-700">
+                                            <li>**Carrusel:** Un carrusel de molinos de viento y del paisaje agrícola para transmitir el viento, la tradición y la vida rural.</li>
+                                            <li>**Stories:** Vistas panorámicas desde el puerto de Seli Ambelou, con un "quiz" sobre la mitología de Zeus.</li>
+                                        </ul>
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Day 20/08 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg">
+                        <div class="collapsible-header p-2 bg-brown-light rounded-lg">
+                            <h3 class="text-xl font-semibold text-gray-800">🗓️ Miércoles 20/08: De Vathi a Rethymno</h3>
+                            <span class="arrow text-lg">▼</span>
+                        </div>
+                        <div class="collapsible-content space-y-4 pt-4">
+                            <!-- Monasterio de Arkadi -->
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <details class="mb-2">
+                                    <summary class="font-bold text-brown text-lg cursor-pointer">🏛️ Monasterio de Arkadi</summary>
+                                    <p class="mt-2 text-gray-700">El **Monasterio de Arkadi** no es solo un lugar de belleza arquitectónica; es un símbolo nacional de la lucha por la independencia de Creta. En 1866, durante el asedio otomano, los cretenses se refugiaron aquí. En un acto de desafío que se convirtió en un mito nacional, decidieron inmolarse haciendo explotar el polvorín del monasterio, sacrificando sus vidas por la libertad. Este trágico evento atrajo la atención internacional sobre la causa cretense y se convirtió en un catalizador para la resistencia. Su arquitectura es una mezcla de estilos renacentista y barroco, lo que lo convierte en un lugar de gran valor histórico y cultural.</p>
+                                    <div class="mt-4">
+                                        <h4 class="font-bold text-brown">Ideas de Contenido:</h4>
+                                        <ul class="list-disc list-inside text-gray-700">
+                                            <li>**Reel:** Un Reel narrativo con voz o texto sobre la historia de resistencia del Monasterio de Arkadi y su arquitectura veneciana.</li>
+                                            <li>**Stories:** Fotos del interior del monasterio y un "quiz" sobre su historia.</li>
+                                        </ul>
+                                    </div>
+                                </details>
+                            </div>
+                            <!-- Lago Kournas -->
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <details class="mb-2">
+                                    <summary class="font-bold text-brown text-lg cursor-pointer">🌊 Lago Kournas</summary>
+                                    <p class="mt-2 text-gray-700">El **Lago Kournas** es el único lago de agua dulce de Creta, un oasis natural y sereno que contrasta con la intensidad histórica del monasterio. Sus aguas, que cambian de color según la luz, son el hogar de tortugas y otras especies de agua dulce. Es un lugar perfecto para un paseo relajante, un baño o simplemente para disfrutar de la tranquilidad de la naturaleza cretense.</p>
+                                    <div class="mt-4">
+                                        <h4 class="font-bold text-brown">Ideas de Contenido:</h4>
+                                        <ul class="list-disc list-inside text-gray-700">
+                                            <li>**Carrusel:** Un carrusel minimalista con fotos del lago y sus reflejos verdes.</li>
+                                            <li>**Stories:** Un "poll" sobre qué lugar es más fotogénico, el lago o el monasterio.</li>
+                                        </ul>
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Etapa 2 -->
+            <section class="mb-12">
+                <h2 class="text-3xl font-bold text-brown mb-4 border-b-2 border-brown pb-2">Etapa 2: Rethymno</h2>
+                <div class="space-y-6">
+                    <!-- Day 21/08 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg">
+                        <div class="collapsible-header p-2 bg-brown-light rounded-lg">
+                            <h3 class="text-xl font-semibold text-gray-800">🗓️ Jueves 21/08: Cerámica y olivares</h3>
+                            <span class="arrow text-lg">▼</span>
+                        </div>
+                        <div class="collapsible-content space-y-4 pt-4">
+                            <!-- Pueblo de Margarites -->
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <details class="mb-2">
+                                    <summary class="font-bold text-brown text-lg cursor-pointer">🏺 Pueblo de Margarites</summary>
+                                    <p class="mt-2 text-gray-700">El pueblo de **Margarites** es un centro de alfarería tradicional cuyas técnicas se remontan a la época minoica. Las excavaciones han revelado que la arcilla de la región ha sido utilizada para la cerámica durante milenios. Este legado artesanal continúa vivo en sus talleres, que ofrecen un viaje en el tiempo a la habilidad manual de la isla. Pasear por sus calles y observar a los alfareros en acción es una forma de conectar con la historia viva de Creta.</p>
+                                    <div class="mt-4">
+                                        <h4 class="font-bold text-brown">Ideas de Contenido:</h4>
+                                        <ul class="list-disc list-inside text-gray-700">
+                                            <li>**Reel:** Un timelapse de un alfarero trabajando en Margarites y tomas en slow-motion de los olivares.</li>
+                                            <li>**Stories:** Un "quiz" sobre el origen de la cerámica cretense.</li>
+                                        </ul>
+                                    </div>
+                                </details>
+                            </div>
+                            <!-- Olivares -->
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <details class="mb-2">
+                                    <summary class="font-bold text-brown text-lg cursor-pointer">🌳 Century-Old Olive Grove</summary>
+                                    <p class="mt-2 text-gray-700">Los **olivares centenarios de Agios Vasilios** son un testimonio viviente de la historia agrícola de Creta. Algunos de estos árboles tienen más de 2000 años, habiendo sobrevivido a las épocas romana, bizantina, veneciana y otomana. Sus troncos retorcidos y majestuosos son un símbolo de la persistencia y la fuerza del espíritu cretense. Caminar entre estos árboles milenarios es una experiencia de inmersión en la profunda conexión de la isla con la tierra y el tiempo.</p>
+                                    <div class="mt-4">
+                                        <h4 class="font-bold text-brown">Ideas de Contenido:</h4>
+                                        <ul class="list-disc list-inside text-gray-700">
+                                            <li>**Reel:** Tomas en slow-motion de los olivares.</li>
+                                            <li>**Post:** Un carrusel de la alfarería y un texto sobre la belleza de lo hecho a mano.</li>
+                                        </ul>
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Day 22/08 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg">
+                        <div class="collapsible-header p-2 bg-brown-light rounded-lg">
+                            <h3 class="text-xl font-semibold text-gray-800">🗓️ Viernes 22/08: Gargantas y costa sur</h3>
+                            <span class="arrow text-lg">▼</span>
+                        </div>
+                        <div class="collapsible-content space-y-4 pt-4">
+                            <!-- Garganta de Kourtaliotiko -->
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <details class="mb-2">
+                                    <summary class="font-bold text-brown text-lg cursor-pointer">🏞️ Garganta de Kourtaliotiko</summary>
+                                    <p class="mt-2 text-gray-700">La **Garganta de Kourtaliotiko** es famosa por un fenómeno natural único: el viento que sopla a través de sus formaciones rocosas produce un sonido que se asemeja al aplauso, de ahí su nombre, que significa "la garganta de los aplausos". Es un lugar de gran belleza geológica, ideal para una caminata corta y para sentir la fuerza de la naturaleza cretense.</p>
+                                    <div class="mt-4">
+                                        <h4 class="font-bold text-brown">Ideas de Contenido:</h4>
+                                        <ul class="list-disc list-inside text-gray-700">
+                                            <li>**Reel:** Un Reel de POV de senderismo en las gargantas, capturando la flora y la sombra fresca.</li>
+                                        </ul>
+                                    </div>
+                                </details>
+                            </div>
+                            <!-- Playa de Preveli -->
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <details class="mb-2">
+                                    <summary class="font-bold text-brown text-lg cursor-pointer">🏖️ Playa de Preveli</summary>
+                                    <p class="mt-2 text-gray-700">En la desembocadura de la garganta, la **Playa de Preveli** es un oasis tropical donde el **Gran Río (Megalopotamos)** se encuentra con el mar. Este idílico lugar, rodeado por un bosque de palmeras, también tiene un pasado heroico: durante la **Batalla de Creta** en la Segunda Guerra Mundial, el Monasterio de Preveli jugó un papel crucial, sirviendo como refugio y punto de evacuación para cientos de soldados aliados que escapaban de las fuerzas alemanas. La combinación de la naturaleza exuberante y la historia de guerra lo convierten en un lugar de gran significado.</p>
+                                    <div class="mt-4">
+                                        <h4 class="font-bold text-brown">Ideas de Contenido:</h4>
+                                        <ul class="list-disc list-inside text-gray-700">
+                                            <li>**Reel:** Un Reel de POV bajando las escaleras hasta la playa de Preveli, mostrando el río, las palmeras y el mar.</li>
+                                            <li>**Stories:** Panorámicas de la playa y el palmeral.</li>
+                                            <li>**Post:** Una foto del palmeral con un texto sobre la belleza de los contrastes naturales.</li>
+                                        </ul>
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Etapa 3 -->
+            <section class="mb-12">
+                <h2 class="text-3xl font-bold text-brown mb-4 border-b-2 border-brown pb-2">Etapa 3: Platanias – Chania</h2>
+                <div class="space-y-6">
+                    <!-- Day 23/08 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg">
+                        <div class="collapsible-header p-2 bg-brown-light rounded-lg">
+                            <h3 class="text-xl font-semibold text-gray-800">🗓️ Sábado 23/08: Balos Beach y Gramvousa</h3>
+                            <span class="arrow text-lg">▼</span>
+                        </div>
+                        <div class="collapsible-content space-y-4 pt-4">
+                            <!-- Balos y Gramvousa -->
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <details class="mb-2">
+                                    <summary class="font-bold text-brown text-lg cursor-pointer">🏝️ Balos y Gramvousa</summary>
+                                    <p class="mt-2 text-gray-700">La laguna de **Balos** es el paisaje más famoso de Creta, una bahía espectacular con arenas blancas y rosadas y aguas turquesas. Cerca, la isla de **Gramvousa** alberga una imponente fortaleza veneciana del siglo XVI, construida para defenderse del Imperio Otomano. Con su historia de resistencia, se convirtió en un refugio para los rebeldes cretenses durante la Guerra de Independencia griega. Por esta razón, a menudo se la conoce como "la isla de los piratas" y sus ruinas ofrecen una de las vistas más impresionantes de la costa occidental.</p>
+                                    <div class="mt-4">
+                                        <h4 class="font-bold text-brown">Ideas de Contenido:</h4>
+                                        <ul class="list-disc list-inside text-gray-700">
+                                            <li>**Timelapse:** Un timelapse desde el mirador de Balos.</li>
+                                            <li>**Stories:** Fotos de las aguas turquesas, con un "poll" sobre si prefieren el barco o la caminata.</li>
+                                            <li>**Post:** La foto icónica del mirador, con un texto sobre la recompensa de la aventura.</li>
+                                        </ul>
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Day 24/08 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg">
+                        <div class="collapsible-header p-2 bg-brown-light rounded-lg">
+                            <h3 class="text-xl font-semibold text-gray-800">🗓️ Domingo 24/08: Chania histórico</h3>
+                            <span class="arrow text-lg">▼</span>
+                        </div>
+                        <div class="collapsible-content space-y-4 pt-4">
+                            <!-- Casco Antiguo de Chania -->
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <details class="mb-2">
+                                    <summary class="font-bold text-brown text-lg cursor-pointer">🏙️ Casco Antiguo de Chania</summary>
+                                    <p class="mt-2 text-gray-700">El **casco antiguo de Chania** es un crisol de civilizaciones, construido sobre la antigua ciudad minoica de Kydonia. Su arquitectura actual es una mezcla armoniosa de las épocas veneciana y otomana. El **Puerto Veneciano**, con su faro icónico del siglo XVI, es el corazón de la ciudad. Sus calles estrechas y los edificios de colores pastel y terracota narran la historia de los comerciantes venecianos que lo fundaron y los gobernantes otomanos que lo ocuparon. Pasear por sus calles, especialmente el barrio judío y las mezquitas reconvertidas, es como viajar en el tiempo y descubrir las capas de historia que han dado forma a este puerto.</p>
+                                    <div class="mt-4">
+                                        <h4 class="font-bold text-brown">Ideas de Contenido:</h4>
+                                        <ul class="list-disc list-inside text-gray-700">
+                                            <li>**Reel:** Un paseo por las calles estrechas, capturando detalles de la arquitectura.</li>
+                                            <li>**Stories:** Fotos del faro y del puerto, con un "Question Sticker" sobre cuál es el mejor rincón.</li>
+                                            <li>**Post:** Un carrusel de la vida en Chania y un texto sobre el romanticismo de la ciudad.</li>
+                                        </ul>
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Day 25/08 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg">
+                        <div class="collapsible-header p-2 bg-brown-light rounded-lg">
+                            <h3 class="text-xl font-semibold text-gray-800">🗓️ Lunes 25/08: Elafonisi y Omprogialos</h3>
+                            <span class="arrow text-lg">▼</span>
+                        </div>
+                        <div class="collapsible-content space-y-4 pt-4">
+                            <!-- Elafonisi -->
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <details class="mb-2">
+                                    <summary class="font-bold text-brown text-lg cursor-pointer">🏖️ Elafonisi</summary>
+                                    <p class="mt-2 text-gray-700">**Elafonisi** es una reserva natural conocida por su arena rosada, que proviene de millones de conchas marinas microscópicas. Es un ecosistema único y un lugar de belleza de otro mundo. En 1824, durante la Guerra de Independencia griega, fue escenario de una masacre por parte de los otomanos que se saldó con la muerte de cientos de mujeres y niños. Hoy, el lugar está protegido, y su serenidad y belleza invitan a la reflexión sobre su historia. La menos concurrida **Omprogialos** nos ofrece un contraste con su belleza salvaje y sus aguas profundas.</p>
+                                    <div class="mt-4">
+                                        <h4 class="font-bold text-brown">Ideas de Contenido:</h4>
+                                        <ul class="list-disc list-inside text-gray-700">
+                                            <li>**Reel de drone:** Tomas aéreas con sonido natural de las playas del oeste, para mostrar la arena rosa y las aguas turquesas.</li>
+                                            <li>**Stories:** Fotos de la arena rosada, con un "quiz" sobre su origen.</li>
+                                            <li>**Post:** Una foto de la puesta de sol en Elafonisi con un texto poético sobre la belleza natural.</li>
+                                        </ul>
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Day 26/08 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg">
+                        <div class="collapsible-header p-2 bg-brown-light rounded-lg">
+                            <h3 class="text-xl font-semibold text-gray-800">🗓️ Martes 26/08: Seitan Limania y Monasterio</h3>
+                            <span class="arrow text-lg">▼</span>
+                        </div>
+                        <div class="collapsible-content space-y-4 pt-4">
+                            <!-- Seitan Limania y Gouverneto -->
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <details class="mb-2">
+                                    <summary class="font-bold text-brown text-lg cursor-pointer">🐐 Seitan Limania y Monasterio de Gouverneto</summary>
+                                    <p class="mt-2 text-gray-700">**Seitan Limania**, que en turco significa "puertos del diablo", debe su nombre a la forma inusual y a la dificultad de acceso de la bahía. Es una playa de belleza salvaje, enclavada entre acantilados de mármol blanco. El viaje es una aventura, y la recompensa es una playa paradisíaca. Cerca se encuentra el **Monasterio de Gouverneto**, un impresionante ejemplo de arquitectura monástica veneciana. Fundado en el siglo XVI, ha servido como centro de fe y conocimiento a lo largo de los siglos. Está construido en una zona desértica, lo que refuerza su atmósfera de recogimiento y paz, un contraste perfecto con la vitalidad salvaje de la playa.</p>
+                                    <div class="mt-4">
+                                        <h4 class="font-bold text-brown">Ideas de Contenido:</h4>
+                                        <ul class="list-disc list-inside text-gray-700">
+                                            <li>**Reel:** Un split screen de tomas de tierra y mar para mostrar el contraste geográfico de la zona.</li>
+                                            <li>**Stories:** Fotos del monasterio y la zona.</li>
+                                            <li>**Post:** Una foto de la bahía con un texto sobre la belleza de los lugares escondidos.</li>
+                                        </ul>
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Day 27/08 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg">
+                        <div class="collapsible-header p-2 bg-brown-light rounded-lg">
+                            <h3 class="text-xl font-semibold text-gray-800">🗓️ Miércoles 27/08: Miradores y costa de Maleme</h3>
+                            <span class="arrow text-lg">▼</span>
+                        </div>
+                        <div class="collapsible-content space-y-4 pt-4">
+                            <!-- Costa de Maleme -->
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <details class="mb-2">
+                                    <summary class="font-bold text-brown text-lg cursor-pointer">📍 Costa de Maleme y cementerio alemán</summary>
+                                    <p class="mt-2 text-gray-700">La costa de Maleme es famosa por su **cementerio de guerra alemán**, un lugar de profunda reflexión histórica y silencio. Aquí yacen los paracaidistas alemanes que cayeron durante la **Batalla de Creta** en 1941, uno de los capítulos más intensos de la Segunda Guerra Mundial en la isla. Es un recordatorio de los horrores de la guerra y un lugar para honrar la memoria. Por otro lado, la **Capilla de Agios Nikolaos en Georgioupoli** es un lugar de gran devoción marinera. Esta pequeña iglesia, accesible a través de un estrecho muelle de rocas que se adentra en el mar, ofrece un camino espiritual y una vista icónica de las olas rompiendo a sus pies.</p>
+                                    <div class="mt-4">
+                                        <h4 class="font-bold text-brown">Ideas de Contenido:</h4>
+                                        <ul class="list-disc list-inside text-gray-700">
+                                            <li>**Reel:** Un Reel contemplativo con música lenta, capturando la atmósfera de memoria y silencio del cementerio alemán de Maleme.</li>
+                                            <li>**POV:** Un Reel de POV caminando sobre el muelle de la capilla de Agios Nikolaos, para transmitir el camino espiritual y las olas.</li>
+                                            <li>**Post:** Un carrusel con fotos de la costa de Maleme y los acantilados.</li>
+                                        </ul>
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Day 28/08 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg">
+                        <div class="collapsible-header p-2 bg-brown-light rounded-lg">
+                            <h3 class="text-xl font-semibold text-gray-800">🗓️ Jueves 28/08: Día libre en Platanias</h3>
+                            <span class="arrow text-lg">▼</span>
+                        </div>
+                        <div class="collapsible-content space-y-4 pt-4">
+                            <!-- Platanias -->
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <details class="mb-2">
+                                    <summary class="font-bold text-brown text-lg cursor-pointer">📸 Día libre creativo</summary>
+                                    <p class="mt-2 text-gray-700">Platanias es un pueblo costero que, a pesar de su popularidad turística, ha conservado su encanto local y su ritmo de vida relajado. Históricamente, al igual que gran parte de Creta, ha sido testigo de la turbulenta historia de la isla. Hoy en día, es el lugar ideal para un día libre, para explorar la cotidianidad de la isla, disfrutar de sus playas y encontrar rincones con encanto. Es una oportunidad para desconectar y disfrutar de la vida lenta antes de la partida.</p>
+                                    <div class="mt-4">
+                                        <h4 class="font-bold text-brown">Ideas de Contenido:</h4>
+                                        <ul class="list-disc list-inside text-gray-700">
+                                            <li>**Carrusel:** Un carrusel de la vida local en Platanias, capturando detalles de la cotidianidad y el encanto del pueblo.</li>
+                                            <li>**Stories:** Fotos de las compras, la cena de despedida, y los rincones que más os han gustado.</li>
+                                            <li>**Post:** Una foto de la playa de Platanias al atardecer con un texto sobre la gratitud por el viaje.</li>
+                                        </ul>
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Day 29/08 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg">
+                        <div class="collapsible-header p-2 bg-brown-light rounded-lg">
+                            <h3 class="text-xl font-semibold text-gray-800">🗓️ Viernes 29/08: Heraklion y despedida</h3>
+                            <span class="arrow text-lg">▼</span>
+                        </div>
+                        <div class="collapsible-content space-y-4 pt-4">
+                            <!-- Heraklion -->
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <details class="mb-2">
+                                    <summary class="font-bold text-brown text-lg cursor-pointer">🏛️ Último paseo en Heraklion</summary>
+                                    <p class="mt-2 text-gray-700">El último día es para despedirse de Creta. Heraklion, con su historia veneciana y su vibrante vida moderna, es el lugar perfecto para un último paseo, una comida tradicional y la reflexión sobre la nostalgia que ya se empieza a sentir.</p>
+                                    <div class="mt-4">
+                                        <h4 class="font-bold text-brown">Ideas de Contenido:</h4>
+                                        <ul class="list-disc list-inside text-gray-700">
+                                            <li>**Reel:** Un Reel resumen del viaje, con clips de todos los momentos clave, para transmitir una sensación de cierre y nostalgia.</li>
+                                            <li>**Stories:** Un "Question Sticker" de "What should be our next destination?".</li>
+                                            <li>**Post:** Una foto de la puesta de sol en Heraklion con un texto de despedida.</li>
+                                        </ul>
+                                    </div>
+                                </details>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const dayHeaders = document.querySelectorAll('.collapsible-header');
+            
+            dayHeaders.forEach(header => {
+                header.addEventListener('click', function() {
+                    const content = this.nextElementSibling;
+                    const arrow = this.querySelector('.arrow');
+                    
+                    if (content.classList.contains('expanded')) {
+                        content.classList.remove('expanded');
+                        arrow.classList.remove('expanded');
+                    } else {
+                        // Collapse other open sections
+                        document.querySelectorAll('.collapsible-content.expanded').forEach(openContent => {
+                            openContent.classList.remove('expanded');
+                        });
+                        document.querySelectorAll('.collapsible-header.expanded .arrow').forEach(openArrow => {
+                            openArrow.classList.remove('expanded');
+                        });
+                        
+                        content.classList.add('expanded');
+                        this.classList.add('expanded');
+                        arrow.classList.add('expanded');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
